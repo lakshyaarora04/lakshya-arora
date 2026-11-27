@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Data pack protection (DO NOT COMMIT RAW DATA PACK)
+ridgeline_data_pack*
+data/
+gps/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and scratch
+*.log
+scratch/
