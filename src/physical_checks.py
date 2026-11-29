@@ -209,14 +209,15 @@ def check_physical_limits(
             })
             
     # 2. Nighttime GHI check using solar elevation calculation
+    # Minor zero-offsets (1-15 W/m²) are normal thermal noise in pyranometers.
+    # Only flag significant solar radiation (> 25 W/m²) occurring at true night.
     if "ghi_wm2" in df.columns and station_meta is not None and ASTRAL_AVAILABLE:
         try:
             lat = float(station_meta["lat"])
             lon = float(station_meta["lon"])
             loc = LocationInfo(name=sid, region="Network", timezone="UTC", latitude=lat, longitude=lon)
             
-            # Sub-sample or compute solar elevation for records where GHI > 0
-            pos_ghi = df[df["ghi_wm2"] > 0].copy()
+            pos_ghi = df[df["ghi_wm2"] > 25.0].copy()
             if not pos_ghi.empty:
                 night_indices = []
                 for idx, row in pos_ghi.iterrows():
