@@ -1,6 +1,9 @@
 Lakshya Arora
-arora.lakshya04@gmail.com
-https://drive.google.com/file/d/1jbBLgyZP--ABlnTyIT3r804YdvytcOt_/view?usp=sharing
+
+Email: arora.lakshya04@gmail.com
+
+Google drive link: https://drive.google.com/file/d/1jbBLgyZP--ABlnTyIT3r804YdvytcOt_/view?usp=sharing
+
 Run: python checker.py /path/to/ridgeline_data_pack
 
 # Ridgeline Schools Weather Network Quality Control System
