@@ -1,0 +1,16 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,temp_c,2025-03-01 00:00,2025-04-11 23:50,alpine elevation regime,keep,"High elevation (2913.0m) explains low temperature regime (mean -3.6°C, min -18.7°C; consistent with lapse rate)"
+S02,pressure_hpa,2025-03-22 12:20,2025-04-11 23:50,pressure calibration shift,correct,sensor board replacement offset +6.95 hPa relative to peers; correct by subtracting +6.95 hPa
+S03,temp_c,2025-03-05 14:20,2025-03-05 14:20,isolated spike,correct,spike to -40.0; correct by linear interpolation to -3.3
+S03,temp_c,2025-03-12 03:40,2025-03-12 03:40,isolated spike,correct,spike to 85.0; correct by linear interpolation to 6.7
+S03,temp_c,2025-03-18 06:00,2025-03-21 14:00,frozen sensor,exclude,sensor flatlined at 6.5 for 481 intervals (80.2h; ADC freeze)
+S03,temp_c,2025-04-02 22:10,2025-04-02 22:10,isolated spike,correct,spike to -40.0; correct by linear interpolation to 8.6
+S03,temp_c,2025-04-08 09:50,2025-04-08 09:50,isolated spike,correct,spike to 85.0; correct by linear interpolation to 0.7
+S04,rain_mm,2025-03-29 00:00,2025-03-30 23:50,rain gauge blockage,exclude,gauge blocked by debris during regional storm (recorded 0.0 mm vs 29.2 mm peer median)
+S04,rain_mm,2025-04-02 16:10,2025-04-02 16:30,rain gauge maintenance flush,exclude,artificial rain dump of 33.4 mm in 30 min while network is dry; bucket tipped during cleaning
+S05,metadata,2025-03-01 00:00,2025-04-11 23:50,coordinate mismatch,correct,install sheet lat 39.57 differs by 20.45 km from GPS lat 39.754; correct metadata to GPS
+S05,rh_pct,2025-03-07 12:00,2025-03-11 00:00,humidity sensor saturation,exclude,RH saturated at 105.0% for 84.2h despite midday sun (832 W/m²); sensor wetting/failure
+S06,metadata,2025-03-24 17:00,2025-04-11 23:50,clock rollback offset,correct,clock offset of -6.0h detected from GPS; corrected timestamps by subtracting offset
+S07,wind_kmh,2025-03-26 00:00,2025-04-11 23:50,anemometer scaling discrepancy,correct,replacement anemometer scaling mismatch (3.8x drop vs peers); correct by multiplying by 3.8x
+S08,all,2025-03-16 14:00,2025-03-18 01:30,telemetry transmission gap,exclude,214 missing intervals (35.7h gap; likely power or comms outage)
+S08,all,2025-04-05 00:00,2025-04-05 23:50,duplicate upload,exclude,144 duplicated intervals (24.0h; identical server re-upload)
