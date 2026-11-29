@@ -1,6 +1,6 @@
 Lakshya Arora
-lakshyaarora04@gmail.com
-https://youtu.be/placeholder-video-link
+arora.lakshya04@gmail.com
+https://drive.google.com/file/d/1jbBLgyZP--ABlnTyIT3r804YdvytcOt_/view?usp=sharing
 Run: python checker.py /path/to/ridgeline_data_pack
 
 # Ridgeline Schools Weather Network Quality Control System
